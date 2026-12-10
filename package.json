@@ -1,0 +1,1 @@
+{"name":"asm-studio","version":"0.1.0","description":"Compila C/C++ a ensamblador, codigo maquina y binario (x86-64, RISC-V, ARM, MIPS)","scripts":{"start":"node backend/server.js"},"engines":{"node":">=18"}}

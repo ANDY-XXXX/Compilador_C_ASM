@@ -1,0 +1,7 @@
+services:
+  asm-studio:
+    build: .
+    ports: ["3000:3000"]
+    mem_limit: 1g
+    pids_limit: 256
+    security_opt: ["no-new-privileges:true"]

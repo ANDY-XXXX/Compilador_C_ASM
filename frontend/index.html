@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ASM Studio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <header>
+    <h1>ASM<b>.</b>Studio</h1>
+    <div class="ctl">
+      <select id="ex" aria-label="Ejemplo"></select>
+      <select id="lang" aria-label="Lenguaje">
+        <option value="c">C</option>
+        <option value="cpp">C++</option>
+        <option value="python">Python (bytecode)</option>
+        <option value="java">Java (bytecode)</option>
+      </select>
+      <select id="arch" aria-label="Arquitectura"></select>
+      <select id="opt" aria-label="Optimizacion"
+              title="Cuanto trabaja el compilador para mejorar tu codigo. -O0 se parece mas a lo que escribiste.">
+        <option value="0">Sin optimizar (-O0)</option>
+        <option value="1" selected>Basico (-O1)</option>
+        <option value="2">Rapido (-O2)</option>
+        <option value="3">Maximo (-O3)</option>
+      </select>
+      <button id="th" aria-label="Cambiar tema">Tema</button>
+      <button id="go">Compilar (Ctrl+Enter)</button>
+    </div>
+  </header>
+
+  <!-- <div class="steps">
+    <span><b>1</b> Escribe tu codigo</span>
+    <span><b>2</b> Elige lenguaje y destino</span>
+    <span><b>3</b> Mira el resultado a la derecha</span>
+  </div> -->
+
+  <main>
+    <section class="pane">
+      <div id="ed">
+        <pre id="gut"></pre>
+        <textarea id="src" spellcheck="false" aria-label="Codigo fuente"></textarea>
+      </div>
+    </section>
+    <section class="pane">
+      <nav id="tabs">
+        <button data-t="asm" class="on">Ensamblador</button>
+        <button data-t="mc">Codigo maquina</button>
+        <button data-t="bin">Binario</button>
+        <button data-t="vhd">Procesador (VHDL)</button>
+      </nav>
+      <!-- <p id="hint"></p> <----- Descripcion de funcion  -->  
+      <div id="out"><div class="empty">Escribe codigo y pulsa Compilar.</div></div>
+      <footer id="st"></footer>
+    </section>
+  </main>
+
+  <script src="js/vhdl.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
